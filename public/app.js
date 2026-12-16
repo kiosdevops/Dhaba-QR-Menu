@@ -1,5 +1,5 @@
-﻿const RESTAURANT_NAME = "Your Dhaba Name"; // Replace with the restaurant's approved name.
-const WHATSAPP_NUMBER = ""; // Set the receiving WhatsApp number: 8 to 15 international digits, no symbols.
+const RESTAURANT_NAME = "PANJAB DE PARATHE"; // Restaurant name shown in the header, footer, title and WhatsApp order.
+const WHATSAPP_NUMBER = "917383885882"; // Receiving WhatsApp number: 8 to 15 international digits, no symbols.
 const MENU_URL = "data/menu.csv";
 const money = value => `₹${Number(value).toLocaleString("en-IN")}`;
 const state = { menu: [], category: "All", query: "", cart: new Map(), table: null };

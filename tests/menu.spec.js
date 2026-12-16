@@ -1,4 +1,4 @@
-﻿const { test, expect } = require('@playwright/test');
+const { test, expect } = require('@playwright/test');
 const errors = [];
 test.beforeEach(async ({ page }) => {
   errors.length = 0;
@@ -81,7 +81,7 @@ test.describe('menu and cart', () => {
 
 test.describe('WhatsApp draft URL', () => {
   test('encodes complete order and opens no real WhatsApp endpoint', async ({ page }) => {
-    await page.route('**/app.js', async route => { const response = await route.fetch(); const body = (await response.text()).replace('const WHATSAPP_NUMBER = "";', 'const WHATSAPP_NUMBER = "919876543210";'); await route.fulfill({ response, body }); });
+    await page.route('**/app.js', async route => { const response = await route.fetch(); const body = (await response.text()).replace(/const WHATSAPP_NUMBER = "[^"]*";/, 'const WHATSAPP_NUMBER = "919876543210";'); await route.fulfill({ response, body }); });
     await page.addInitScript(() => { window.__handoffUrl = null; window.open = url => { window.__handoffUrl = String(url); return null; }; });
     await openMenu(page, '?table=05');
     await page.getByRole('button', { name: 'Add Amritsari Kulcha to order' }).click();
@@ -91,13 +91,23 @@ test.describe('WhatsApp draft URL', () => {
     const url = new URL(await page.evaluate(() => window.__handoffUrl));
     expect(url.origin + url.pathname).toBe('https://wa.me/919876543210');
     const message = url.searchParams.get('text');
-    expect(message).toContain('Order for Your Dhaba Name'); expect(message).toContain('Table: 05');
+    expect(message).toContain('Order for PANJAB DE PARATHE'); expect(message).toContain('Table: 05');
     expect(message).toContain('Amritsari Kulcha × 2 — ₹360'); expect(message).toContain('Paneer Tikka × 1 — ₹240'); expect(message).toContain('Grand total: ₹600');
     expect(decodeURIComponent(url.searchParams.get('text'))).toBe(message);
   });
+  test('uses the configured restaurant WhatsApp number', async ({ page }) => {
+    await page.addInitScript(() => { window.__handoffUrl = null; window.open = url => { window.__handoffUrl = String(url); return null; }; });
+    await openMenu(page, '?table=03');
+    await page.getByRole('button', { name: 'Add Masala Chai to order' }).click();
+    await page.getByRole('button', { name: /Order on WhatsApp/ }).click();
+    const url = new URL(await page.evaluate(() => window.__handoffUrl));
+    expect(url.origin + url.pathname).toBe('https://wa.me/917383885882');
+    expect(url.searchParams.get('text')).toContain('Order for PANJAB DE PARATHE');
+    await expect(page.locator('.site-header [data-restaurant-name]')).toHaveText('PANJAB DE PARATHE');
+  });
   test('rejects invalid WhatsApp config without opening a popup', async ({ page }) => {
     await page.route('**/app.js', async route => {
-      const response = await route.fetch(); const body = (await response.text()).replace('const WHATSAPP_NUMBER = "";', 'const WHATSAPP_NUMBER = "invalid-number";');
+      const response = await route.fetch(); const body = (await response.text()).replace(/const WHATSAPP_NUMBER = "[^"]*";/, 'const WHATSAPP_NUMBER = "invalid-number";');
       await route.fulfill({ response, body });
     });
     await openMenu(page); await page.getByRole('button', { name: 'Add Masala Chai to order' }).click();

@@ -1,4 +1,4 @@
-﻿const { defineConfig, devices } = require('@playwright/test');
+const { defineConfig, devices } = require('@playwright/test');
 module.exports = defineConfig({
   testDir: './tests', fullyParallel: false, workers: 1,
   reporter: [['list'], ['html', { outputFolder: 'playwright-report', open: 'never' }]],
