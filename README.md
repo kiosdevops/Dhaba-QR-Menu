@@ -1,11 +1,11 @@
-﻿# Dhaba QR Menu & WhatsApp Ordering System
+# Dhaba QR Menu & WhatsApp Ordering System
 
 A frontend only restaurant menu that loads products from CSV and prepares a WhatsApp order draft. Customers review and manually send the order. There is no backend, database, authentication, admin panel, order storage, or payment gateway.
 
 ## Configure the restaurant
 
-1. Edit `public/app.js`: set `RESTAURANT_NAME` to the restaurant’s approved public name and `WHATSAPP_NUMBER` to the receiving number in international digits only (8–15 digits, no `+`, spaces, or punctuation). The restaurant name is an explicit placeholder, and the WhatsApp number is empty by default. Replace both before public launch; the order action safely alerts and remains in-page if the number is not configured.
-2. The configured restaurant name is applied to the header, footer, document title, and WhatsApp draft from `public/app.js`. Edit `public/index.html` description and visible tagline to match approved branding. Do not publish with placeholder branding.
+1. `public/app.js` holds `RESTAURANT_NAME` (currently `PANJAB DE PARATHE`) and `WHATSAPP_NUMBER` (currently `917383885882`). To change them, edit those constants; the number must be international digits only (8–15 digits, no `+`, spaces, or punctuation). If the number is invalid, the order action alerts and stays on the page.
+2. The configured restaurant name is applied to the header, footer, document title, and WhatsApp draft from `public/app.js`. `public/index.html` also contains the name as a fallback, plus the page description and tagline; keep them in sync if the name changes.
 3. Edit `public/data/menu.csv` to update dishes and prices. Keep columns `id,name,description,category,price,image,available`, use unique IDs and nonnegative numeric prices, and use `true`/`false` for availability. Quote fields containing commas or quotes.
 4. Place local image files under `public/assets/images/` and use site-root-relative paths such as `assets/images/dish.svg` in the CSV.
 
@@ -20,7 +20,7 @@ CSV fetching requires HTTP. From the project root run `python -m http.server 800
 1. Connect this repository to a Netlify site, or manually upload the contents of `public/` using Netlify Drop.
 2. For a Git-connected site, keep the base directory at the repository root; `netlify.toml` supplies the publish directory and empty build command.
 3. After deployment, verify the live page, CSV response, image paths, valid and invalid table URLs, and WhatsApp draft generation before sharing QR codes.
-4. Configure the real restaurant name and WhatsApp number before launch. This repository has not been deployed publicly.
+4. Every text file must be saved as UTF-8 **without** a byte-order mark (BOM). A BOM at the start of `netlify.toml` makes Netlify fail with “Invalid TOML document” before deploying.
 
 Other static hosts can publish the contents of `public/` as their site root.
 
@@ -61,8 +61,8 @@ The layout is optimized for 320px+ mobile, tablet, and desktop widths. Category 
 
 Before you publish:
 
-- [ ] Set the approved restaurant name in `public/app.js` and update page tagline/description in `public/index.html`.
-- [ ] Set the restaurant WhatsApp destination in international digits only in `public/app.js`; do not leave the number blank if you intend to accept orders.
+- [ ] Confirm the restaurant name and WhatsApp number in `public/app.js` are correct.
+- [ ] Confirm files are saved as UTF-8 without BOM (especially `netlify.toml`).
 - [ ] Review `public/data/menu.csv` prices, availability, and image paths.
 - [ ] Run `npm test` and confirm the Playwright suite passes.
 - [ ] Confirm the Netlify publish directory is `public` and there is no build command.
@@ -85,6 +85,6 @@ Before you publish:
 
 1. Open `https://<your-netlify-site>/` and confirm branding, menu, CSV, and local dish images load.
 2. Open `https://<your-netlify-site>/?table=01`, `?table=02`, and `?table=05`; each should show the matching table badge. Check a missing or invalid table as well; ordering should be blocked.
-3. Add items and verify quantities and totals. Click the order button only after configuring the real restaurant number; verify the WhatsApp draft has the intended table and items. The customer must manually send it.
+3. Add items and verify quantities and totals. Click the order button and verify the WhatsApp draft has the intended table and items. The customer must manually send it.
 4. Create QR codes from the exact deployed URL plus each table query, for example `https://<your-netlify-site>/?table=01`. Scan every printed QR with a phone and confirm its table number before placing it.
 5. Do not distribute codes or accept orders until the restaurant name, WhatsApp destination, menu, and prices have been reviewed.

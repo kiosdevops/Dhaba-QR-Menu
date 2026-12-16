@@ -1,4 +1,4 @@
-﻿id,name,description,category,price,image,available
+id,name,description,category,price,image,available
 1,Amritsari Kulcha,"Stuffed kulcha served with chole and tangy chutney.",North Indian,180,assets/images/kulcha.svg,true
 2,Paneer Tikka,"Smoky tandoor-grilled paneer with peppers and spices.",Starters,240,assets/images/paneer.svg,true
 3,Dal Makhani,"Slow-cooked black lentils finished with butter and cream.",North Indian,220,assets/images/dal.svg,true

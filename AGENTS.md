@@ -1,4 +1,4 @@
-﻿# Permanent Project Instructions
+# Permanent Project Instructions
 
 ## Project
 Dhaba QR Menu & WhatsApp Ordering System — a static restaurant menu and order handoff application.

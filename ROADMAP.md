@@ -1,4 +1,4 @@
-﻿# Development Roadmap and Acceptance Criteria
+# Development Roadmap and Acceptance Criteria
 
 ## Phase 1 — Project foundation
 **Work:** Establish static folder structure, permanent instructions, roadmap, README, and configuration placeholders.
