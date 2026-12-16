@@ -1,0 +1,27 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#18392d">
+  <meta name="description" content="Browse the Dhaba menu and place your order through WhatsApp.">
+  <title>Restaurant Menu</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <meta property="og:title" content="Restaurant Menu">
+  <meta property="og:description" content="Browse the menu and place your order through WhatsApp.">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="site-header"><div class="header-inner"><a class="brand" href="./" aria-label="Restaurant home"><span class="brand-mark" aria-hidden="true">अ</span><span><strong data-restaurant-name>Restaurant</strong><small>Desi food, made with love</small></span></a><span id="table-badge" class="table-badge">Checking table…</span></div></header>
+  <main>
+    <section class="hero"><div class="hero-copy"><p class="eyebrow">FRESH FROM OUR KITCHEN</p><h1>Good food.<br><em>Good mood.</em></h1><p>Find your favourites and order straight to your table.</p></div><div class="hero-art" aria-hidden="true"><span>🍛</span><i>✦</i></div></section>
+    <section class="menu-section" aria-labelledby="menu-title"><div class="section-heading"><div><p class="eyebrow">MADE FRESH DAILY</p><h2 id="menu-title">Our menu</h2></div><label class="search"><span aria-hidden="true">⌕</span><input id="search" type="search" placeholder="Search dishes…" aria-label="Search dishes"></label></div>
+      <nav id="categories" class="categories" aria-label="Menu categories"></nav><div id="menu-status" class="status" role="status">Loading menu…</div><div id="menu-grid" class="menu-grid"></div>
+    </section>
+    <aside class="cart" aria-labelledby="cart-title"><div class="cart-head"><h2 id="cart-title">Your order <span id="cart-count" class="count">0</span></h2><button id="clear-cart" class="text-button" type="button" hidden>Clear</button></div><div id="cart-items" class="cart-items"><p class="cart-empty">Your cart is waiting for something delicious.</p></div><div class="cart-total"><span>Grand total</span><strong id="cart-total">₹0</strong></div><p id="table-warning" class="table-warning" role="alert" hidden></p><button id="order-button" class="order-button" type="button" disabled>Order on WhatsApp <span aria-hidden="true">↗</span></button><p class="cart-note">You’ll review and send your order in WhatsApp.</p></aside>
+  </main><footer><span data-restaurant-name>Restaurant</span><span>Good food brings us together.</span></footer>
+</body>
+</html>
+
+

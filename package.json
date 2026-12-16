@@ -1,0 +1,13 @@
+﻿{
+  "name": "dhaba-qr-menu",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Static Dhaba QR menu and WhatsApp ordering frontend",
+  "scripts": {
+    "test": "playwright test",
+    "test:report": "playwright show-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.66.0"
+  }
+}
