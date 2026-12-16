@@ -1,7 +1,39 @@
-id,name,description,category,price,image,available
-1,Amritsari Kulcha,"Stuffed kulcha served with chole and tangy chutney.",North Indian,180,assets/images/kulcha.svg,true
-2,Paneer Tikka,"Smoky tandoor-grilled paneer with peppers and spices.",Starters,240,assets/images/paneer.svg,true
-3,Dal Makhani,"Slow-cooked black lentils finished with butter and cream.",North Indian,220,assets/images/dal.svg,true
-4,Masala Chai,"Freshly brewed Indian tea with warming spices.",Beverages,50,assets/images/chai.svg,true
-5,Chole Bhature,"Spiced chickpeas with fluffy golden bhature.",North Indian,190,assets/images/chole.svg,true
-6,Gulab Jamun,"Warm milk dumplings soaked in rose-cardamom syrup.",Desserts,100,assets/images/gulab.svg,true
+﻿id,name,description,category,price,image,available
+1,Aloo Paratha,"Punjabi whole-wheat paratha stuffed with spiced potato, served with curd and pickle.",Punjabi Parathas,90,https://media-assets.swiggy.com/swiggy/image/upload/fl_lossy%2Cf_auto%2Cq_auto%2Cw_300%2Ch_300%2Cc_fit/FOOD_CATALOG/IMAGES/CMS/2026/1/19/28fb48f9-fe87-447c-b623-f5f9cfcd8b48_2e142958-9ab1-44c0-a89d-f1d0b0f4624e.jpg,true
+2,Paneer Paratha,"Whole-wheat paratha stuffed with seasoned paneer, served with curd and pickle.",Punjabi Parathas,130,https://b.zmtcdn.com/data/pictures/chains/5/22566325/1771866531f20922c2-51f2-464d-b4ab-7e62f88b6cef.png,true
+3,Gobi Paratha,Golden paratha stuffed with spiced grated cauliflower.,Punjabi Parathas,110,https://images.unsplash.com/photo-1606491956689-2ea866880c84?w=700,true
+4,Mooli Paratha,Whole-wheat paratha filled with seasoned grated radish.,Punjabi Parathas,110,https://images.unsplash.com/photo-1601050690597-df0568f70950?w=700,true
+5,Mix Veg Paratha,Paratha stuffed with a spiced mix of seasonal vegetables.,Punjabi Parathas,120,https://images.unsplash.com/photo-1601050690117-94f5f6fa8bd7?w=700,true
+6,Paneer Pyaz Paratha,"Paratha filled with paneer, onion, green chilli and Punjabi spices.",Punjabi Parathas,140,https://images.unsplash.com/photo-1601050690597-df0568f70950?w=700,true
+7,Amritsari Kulcha with Chole,"Crisp stuffed kulcha served with spicy chickpea curry, onion and chutney.",Kulcha & Chole,160,https://b.zmtcdn.com/data/pictures/2/20641552/b6978f5156dd7ebe46578ddcfb926207_o2_featured_v2.jpg,true
+8,Plain Kulcha,Soft tandoor-baked Punjabi kulcha brushed with butter.,Kulcha & Chole,55,https://images.unsplash.com/photo-1601050690117-94f5f6fa8bd7?w=700,true
+9,Butter Kulcha,Tandoor-baked kulcha finished with melted butter.,Kulcha & Chole,65,https://images.unsplash.com/photo-1601050690117-94f5f6fa8bd7?w=700,true
+10,Chole Bhature,Punjabi chickpea curry served with fluffy bhature and onion salad.,Kulcha & Chole,150,https://b.zmtcdn.com/data/pictures/chains/3/22674363/17770012258ecbc8e6-f52f-40f1-a7ad-bc8055ea755a.png,true
+11,Chole Puri,"Spiced Punjabi chickpeas served with crisp, puffed puris.",Kulcha & Chole,130,https://images.unsplash.com/photo-1601050690597-df0568f70950?w=700,true
+12,Paneer Tikka,"Tandoor-grilled paneer marinated with yogurt, peppers and spices.",Tandoori Starters,220,https://spicesafari.in/assets/images/Starter.png,true
+13,Malai Paneer Tikka,Creamy yogurt-marinated paneer grilled in the tandoor.,Tandoori Starters,240,https://images.unsplash.com/photo-1567188040759-fb8a883dc6d8?w=700,true
+14,Hara Bhara Kebab,"Spinach, peas and potato patties with herbs, pan-seared until crisp.",Tandoori Starters,160,https://images.unsplash.com/photo-1601050690597-df0568f70950?w=700,true
+15,Paneer Butter Masala,Paneer cubes simmered in a creamy tomato-butter gravy.,Punjabi Main Course,210,https://static.wixstatic.com/media/55a0a9_865671a431be44239b88d61e09a194ab~mv2.png/v1/fill/w_1000%2Ch_667%2Cal_c%2Cq_90%2Cusm_0.66_1.00_0.01/55a0a9_865671a431be44239b88d61e09a194ab~mv2.png,true
+16,Shahi Paneer,"Paneer in a rich, mildly sweet cashew and tomato gravy.",Punjabi Main Course,220,https://images.unsplash.com/photo-1631452180519-c014fe946bc7?w=700,true
+17,Kadai Paneer,"Paneer tossed with capsicum, onion and freshly ground kadai masala.",Punjabi Main Course,220,https://images.unsplash.com/photo-1631452180519-c014fe946bc7?w=700,true
+18,Palak Paneer,Paneer cubes in a smooth spinach gravy with Indian spices.,Punjabi Main Course,200,https://images.unsplash.com/photo-1631452180519-c014fe946bc7?w=700,true
+19,Matar Paneer,Paneer and green peas cooked in a spiced tomato-onion gravy.,Punjabi Main Course,190,https://images.unsplash.com/photo-1631452180519-c014fe946bc7?w=700,true
+20,Dal Makhani,Slow-cooked whole black lentils finished with butter and cream.,Punjabi Main Course,180,https://dineout-media-assets.swiggy.com/swiggy/image/upload/fl_lossy%2Cf_auto%2Cq_auto%2Cw_600%2Ch_468/DINEOUT_ALL_RESTAURANTS/IMAGES/RESTAURANT_IMAGE_SERVICE/2026/6/10/f7db7fb2-3c52-4dae-8b9e-f208614d360a_Manch34718FOODSHOTS3e128f6449b344835ad481d7d963bc3db.JPG,true
+21,Dal Tadka,"Yellow lentils tempered with cumin, garlic, chilli and ghee.",Punjabi Main Course,150,https://images.unsplash.com/photo-1546833999-b9f581a1996d?w=700,true
+22,Chana Masala,Chickpeas simmered in a tangy Punjabi onion-tomato masala.,Punjabi Main Course,160,https://images.unsplash.com/photo-1582576163090-09d3b6c3c5c9?w=700,true
+23,Mix Veg,Seasonal vegetables cooked with Punjabi spices and a tomato-onion base.,Punjabi Main Course,170,https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=700,true
+24,Jeera Rice,Fluffy basmati rice tempered with cumin and fresh coriander.,Rice & Meals,110,https://images.unsplash.com/photo-1516684732162-798a0062be99?w=700,true
+25,Veg Pulao,"Basmati rice cooked with vegetables, whole spices and herbs.",Rice & Meals,140,https://images.unsplash.com/photo-1516684732162-798a0062be99?w=700,true
+26,Rajma Chawal,Punjabi kidney-bean curry served with steamed rice.,Rice & Meals,150,https://www.gomill.in/menu/Rajma%20Chawal.png,true
+27,Punjabi Veg Thali,"Dal, paneer curry, seasonal vegetables, rice, roti, salad and raita.",Thali,240,https://media-assets.swiggy.com/swiggy/image/upload/fl_lossy%2Cf_auto%2Cq_auto%2Cw_400/vzghq4uy2t8nqrmyqr10,true
+28,Mini Punjabi Thali,"One seasonal curry, dal, three rotis, rice, salad and pickle.",Thali,190,https://images.unsplash.com/photo-1546833999-b9f581a1996d?w=700,true
+29,Tandoori Roti,Whole-wheat roti baked in a traditional tandoor.,Indian Breads,20,https://images.unsplash.com/photo-1601050690117-94f5f6fa8bd7?w=700,true
+30,Butter Roti,Tandoori whole-wheat roti brushed with butter.,Indian Breads,25,https://images.unsplash.com/photo-1601050690117-94f5f6fa8bd7?w=700,true
+31,Butter Naan,Soft leavened naan baked in the tandoor and topped with butter.,Indian Breads,45,https://images.unsplash.com/photo-1601050690117-94f5f6fa8bd7?w=700,true
+32,Garlic Naan,"Tandoor-baked naan topped with garlic, coriander and butter.",Indian Breads,60,https://images.unsplash.com/photo-1601050690117-94f5f6fa8bd7?w=700,true
+33,Punjabi Sweet Lassi,"Chilled, creamy sweet yogurt drink topped with pistachio.",Beverages,80,https://phoranmasala.com/cdn/shop/articles/lassi-recipe-punjabs-refreshing-yogurt-drink.png?v=1762363138&width=1100,true
+34,Masala Chaas,Refreshing salted buttermilk blended with roasted cumin and coriander.,Beverages,45,https://images.unsplash.com/photo-1556679343-c7306c1976bc?w=700,true
+35,Masala Chai,Freshly brewed Indian tea simmered with milk and warming spices.,Beverages,25,https://media-assets.swiggy.com/swiggy/image/upload/fl_lossy%2Cf_auto%2Cq_auto/FOOD_CATALOG/IMAGES/CMS/2026/1/2/6e34a9a5-8ea4-4d22-b586-fdbae22e1aad_c1bdcee6-dcd8-49eb-b2e0-624138af690c.jpg,true
+36,Gulab Jamun,Soft milk-solid dumplings soaked in cardamom and rose-scented syrup.,Desserts,60,https://images.unsplash.com/photo-1666190092159-3a9b4a5a1f0f?w=700,true
+37,Gajar Ka Halwa,"Slow-cooked carrot pudding with milk, ghee, nuts and cardamom.",Desserts,90,https://images.unsplash.com/photo-1605197161470-5d8a6d4f9d9d?w=700,true
+38,Kheer,"Creamy rice pudding simmered with milk, cardamom and nuts.",Desserts,70,https://images.unsplash.com/photo-1574484284002-952d92456975?w=700,true
